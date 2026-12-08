@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ANATOMY 360 — inson anatomiyasi bo‘yicha interaktiv ta’lim platformasi.">
+  <title>ANATOMY 360 | Inson anatomiyasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ANATOMY 360 bosh sahifa">
+      <span class="brand-mark">A<span>+</span></span>
+      <span><b>ANATOMY</b><small>360 · HUMAN BODY ATLAS</small></span>
+    </a>
+    <nav class="nav-links">
+      <a class="active" href="#explore">Anatomiya</a>
+      <a href="#systems">Tizimlar</a>
+      <a href="#about">Loyiha haqida</a>
+    </nav>
+    <div class="top-actions">
+      <span class="live-dot"></span><span class="top-label">TA’LIM PLATFORMASI</span>
+      <button class="theme-btn" id="themeToggle" aria-label="Rang rejimini almashtirish">☼</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> INTERAKTIV ANATOMIYA ENSIKLOPEDIYASI</div>
+        <h1>Inson tanasini<br><em>yangi nigoh</em> bilan o‘rganing.</h1>
+        <p class="hero-text">Organlar, tana tizimlari va ularning vazifalarini bitta zamonaviy makonda kashf eting. Tanlang, o‘rganing va bilimlaringizni kengaytiring.</p>
+        <div class="hero-stats">
+          <div><b>20+</b><span>Organ va tuzilma</span></div>
+          <i></i><div><b>9</b><span>Tana tizimi</span></div><i></i><div><b>3D-ready</b><span>Interaktiv atlas</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Inson anatomiyasi dekorativ tasviri">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="art-label label-top">HUMAN ANATOMY <span>01 / 09</span></div>
+        <div class="body-figure">
+          <div class="body-head"></div><div class="body-neck"></div><div class="body-torso"></div>
+          <div class="body-arm arm-left"></div><div class="body-arm arm-right"></div>
+          <div class="body-leg leg-left"></div><div class="body-leg leg-right"></div>
+          <span class="organ-dot dot-brain"></span><span class="organ-dot dot-heart"></span><span class="organ-dot dot-lungs"></span>
+        </div>
+        <div class="art-label label-bottom"><span class="pulse"></span> EXPLORE THE HUMAN BODY</div>
+      </div>
+    </section>
+
+    <section class="explorer section" id="explore">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 — ORGANLAR ATLASI</div><h2>Organni tanlang</h2><p>Organ ustiga bosing — uning tuzilishi va vazifalari haqida bilib oling.</p></div>
+        <div class="gender-switch" role="group" aria-label="Organizm turini tanlash">
+          <button class="gender-btn selected" data-gender="male">♂ Erkak</button>
+          <button class="gender-btn" data-gender="female">♀ Ayol</button>
+        </div>
+      </div>
+      <div class="explorer-layout">
+        <aside class="organ-sidebar">
+          <label class="search-box"><span>⌕</span><input id="organSearch" type="search" placeholder="Organni qidirish..." autocomplete="off"></label>
+          <div class="filter-title">TANA TIZIMLARI</div>
+          <div class="system-filters" id="systemFilters"></div>
+          <div class="sidebar-note"><span>✦</span><div><b>Bilarmidingiz?</b><p>Inson tanasidagi organlar bir-biri bilan hamkorlikda ishlaydi va organizm muvozanatini saqlaydi.</p></div></div>
+        </aside>
+        <div class="organ-content">
+          <div class="organ-grid" id="organGrid" aria-live="polite"></div>
+          <div class="empty-state hidden" id="emptyState">Bu qidiruv bo‘yicha organ topilmadi.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="systems-section section" id="systems">
+      <div class="section-heading compact">
+        <div><div class="eyebrow">02 — ORGANIZM ARXITEKTURASI</div><h2>Tana tizimlari</h2><p>Organizmni tashkil etuvchi asosiy tizimlar bilan tanishing.</p></div>
+      </div>
+      <div class="systems-grid" id="systemsGrid"></div>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="about-card">
+        <div class="about-icon">✚</div>
+        <div><div class="eyebrow">BILIM · ANATOMIYA · SALOMATLIK</div><h2>Bilim — sog‘lom kelajak poydevori.</h2><p>ANATOMY 360 anatomiyani o‘rganish uchun yaratilgan ta’limiy demo-platformadir. Ma’lumotlar umumiy tanishtiruv maqsadida beriladi.</p></div>
+        <a href="#explore" class="outline-link">O‘rganishni boshlash <span>↗</span></a>
+      </div>
+      <p class="disclaimer">Eslatma: Ushbu sayt tibbiy tashxis, davolash tavsiyasi yoki shifokor maslahatining o‘rnini bosmaydi. Klinik qarorlar uchun tasdiqlangan tibbiy manbalar va mutaxassis ko‘rsatmalariga murojaat qiling.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">A<span>+</span></span><span><b>ANATOMY</b><small>360 · HUMAN BODY ATLAS</small></span></a><span>© 2026 ANATOMY 360 · Ta’limiy loyiha</span><a href="#explore">Yuqoriga ↑</a></footer>
+
+  <div class="modal-backdrop hidden" id="organModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <article class="organ-modal">
+      <button class="modal-close" id="modalClose" aria-label="Yopish">×</button>
+      <div class="modal-visual"><div class="modal-symbol" id="modalSymbol">♡</div><span class="visual-caption">ANATOMY 360 / ORGAN PROFILE</span></div>
+      <div class="modal-info">
+        <div class="eyebrow" id="modalSystem">ORGAN TIZIMI</div>
+        <h2 id="modalTitle">Yurak</h2>
+        <p class="latin" id="modalLatin">Cor</p>
+        <p class="modal-intro" id="modalIntro"></p>
+        <div class="info-block"><h3>Asosiy vazifasi</h3><p id="modalFunction"></p></div>
+        <div class="info-block"><h3>Tuzilishi va joylashuvi</h3><p id="modalStructure"></p></div>
+        <div class="info-block"><h3>Qiziqarli ma’lumot</h3><p id="modalFact"></p></div>
+        <div class="modal-foot">Ma’lumot umumiy ta’limiy maqsadda taqdim etilgan.</div>
+      </div>
+    </article>
+  </div>
+  <script src="organs.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
